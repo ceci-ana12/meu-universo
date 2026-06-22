@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Quem é você no meu universo?</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<div class="login">
+
+<h1>🪐 Entre no seu planeta</h1>
+
+<p>Nem todo planeta se abre para qualquer pessoa</p>
+
+<div class="campo">
+<input type="password" id="senha" placeholder="Digite sua senha">
+<button class="olho" onclick="mostrarSenha()">👁️</button>
+</div>
+
+<button class="entrar" onclick="entrar()">Entrar</button>
+
+<div class="frases">
+<span>"Ahta que fofo" — Mavi</span>
+<span>"Credoo" — Marília</span>
+<span>"Meninaa" — Nathalia</span>
+<span>"Shiu aí fia" — Xu</span>
+<span>"Armaria" — Dudu</span>
+</div>
+
+</div>
+
+<h1 id="titulo">Quem é você no meu universo?</h1>
+
+<div class="universo">
+
+<div class="planeta p1" data-user="Mavi">
+<div class="saturno"></div>
+<div class="nome">Mavi</div>
+</div>
+
+<div class="planeta p2" data-user="Marília">
+<div class="venus"></div>
+<div class="nome">Marília</div>
+</div>
+
+<div class="planeta p3" data-user="Nathalia">
+<div class="jupiter"></div>
+<div class="nome">Nathalia</div>
+</div>
+
+<div class="planeta p4" data-user="Dudu">
+<div class="urano"></div>
+<div class="nome">Dudu</div>
+</div>
+
+<div class="planeta p5" data-user="Xu">
+<div class="netuno"></div>
+<div class="nome">Xu</div>
+</div>
+
+<div class="centro">☀️</div>
+
+</div>
+
+<div class="overlay" id="overlay">
+
+<div class="card">
+
+<button onclick="voltar()">⌂</button>
+<button onclick="fechar()">✕</button>
+
+<div id="icone"></div>
+<h2 id="nomeCard"></h2>
+<p id="texto"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
